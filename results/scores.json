@@ -1,0 +1,26 @@
+{
+  "chosen": "Linear SVM",
+  "models": [
+    {
+      "model": "Naive Bayes (first version)",
+      "cv_accuracy": 0.817,
+      "cv_std": 0.015,
+      "test_accuracy": 0.805,
+      "test_f1": 0.801
+    },
+    {
+      "model": "Logistic regression",
+      "cv_accuracy": 0.859,
+      "cv_std": 0.014,
+      "test_accuracy": 0.855,
+      "test_f1": 0.856
+    },
+    {
+      "model": "Linear SVM",
+      "cv_accuracy": 0.876,
+      "cv_std": 0.011,
+      "test_accuracy": 0.873,
+      "test_f1": 0.874
+    }
+  ]
+}
