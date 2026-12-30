@@ -1,0 +1,5 @@
+scikit-learn>=1.5
+streamlit>=1.40
+matplotlib>=3.8
+joblib
+google-genai>=1.0

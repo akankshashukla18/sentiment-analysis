@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+data/
+results/model.joblib
+.pytest_cache/
+results/confusion.png
